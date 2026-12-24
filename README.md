@@ -122,7 +122,3 @@ Yes — tap the language button in the header. Persian is fully right-to-left, w
 
 **Multiplayer?**
 No. The wars are between colonies run by the swarm engine — the fun is tuning the species and watching who wins.
-
-## Lineage & credits
-
-Morchestan is a browser-native rebuild of [Ant-Colony-Simulator](https://github.com/Polaris-Void/Ant-Colony-Simulator) (Polaris-Void) — rewritten architecture, war mode, species and economy — carrying the visual identity of [Rastyar](https://github.com/Polaris-Void/Rastyar). The interface is set in **Vazirmatn** by Saber Rastikerdar, embedded for offline use.
