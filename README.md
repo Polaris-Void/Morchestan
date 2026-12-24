@@ -1,5 +1,4 @@
-**The single-file ant colony war game — download it, open it, play.**
-Thousands of ants forage, lay pheromone trails and find the shortest paths on their own — no ant knows the route, the swarm does. Raise one colony in a sandbox, or set two to four colonies against each other and let them breed, fight and starve until one nest is left standing. Everything — engine, art, fonts, both languages, this whole game — lives in one HTML file that runs offline in any modern browser.
+<div align="center">
 
 English | [فارسی](README.FA.md)
 
@@ -7,17 +6,25 @@ English | [فارسی](README.FA.md)
 [![Play online](https://img.shields.io/badge/play-online-00f2fe)](https://polaris-void.github.io/Morchestan/)
 [![Offline](https://img.shields.io/badge/offline-zero%20dependencies-ff6b1a)](#requirements)
 
+<a href="https://polaris-void.github.io/Morchestan/"><img src="home-colony.webp" alt="Morchestan — one colony carving its trails through the world" width="100%"></a>
+
+**The single-file ant colony war game — download it, open it, play.**
+
+Thousands of ants forage, lay pheromone trails and find the shortest paths on their own — no ant knows the route, the swarm does. Raise one colony in a sandbox, or set two to four colonies against each other and let them breed, fight and starve until one nest is left standing. Everything — engine, art, fonts, both languages, this whole game — lives in one HTML file that runs offline in any modern browser.
+
+</div>
+
 ---
 
 ## Screenshots
 
-| The home view | Colony War |
-| :---: | :---: |
-| ![One colony carving its trails through the world](screenshots/home-colony.webp) | ![Three colonies fighting over the food](screenshots/colony-war.webp) |
+**Colony War** — three rival colonies fighting over the food, with the live leaderboard tracking ants, food, kills and losses:
 
-A maze scenario under the Cyberpunk palette — the world always fills the screen edge to edge, with the panel folded away:
+![Three colonies fighting over the food](colony-war.webp)
 
-![The maze scenario in full-bleed view](screenshots/maze-cyberpunk.webp)
+**Maze · Cyberpunk** — the maze scenario under the Cyberpunk palette; the world fills the screen edge to edge, with the panel folded away:
+
+![The maze scenario in full-bleed view](maze-cyberpunk.webp)
 
 ---
 
