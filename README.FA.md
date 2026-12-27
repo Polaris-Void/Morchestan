@@ -2,11 +2,18 @@
 
 [English](README.md) | فارسی
 
-[![Release](https://img.shields.io/github/v/release/Polaris-Void/Morchestan?color=2ea44f)](https://github.com/Polaris-Void/Morchestan/releases)
-[![بازی آنلاین](https://img.shields.io/badge/%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-00f2fe)](https://polaris-void.github.io/Morchestan/)
-[![آفلاین](https://img.shields.io/badge/%D8%A2%D9%81%D9%84%D8%A7%DB%8C%D9%86-%D8%A8%D8%AF%D9%88%D9%86%20%D9%88%D8%A7%D8%A8%D8%B3%D8%AA%DA%AF%DB%8C-ff6b1a)](#requirements-fa)
+**نسخهٔ ۵٫۰ · جنگ ۲ تا ۴ کلونی · تا ۲٬۵۰۰ مورچه · ≈۴۴۶ کیلوبایت**
 
-<a href="https://polaris-void.github.io/Morchestan/"><img src="home-colony.webp" alt="مورچستان — یک کلونی در حال ترسیم ردهایش روی زمین" width="100%"></a>
+[![آفلاین صددرصد](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
+[![یک فایل HTML](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
+[![بدون داده‌برداری](https://img.shields.io/badge/telemetry-none-0b7d72)](#)
+[![بدون وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#)
+[![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
+[![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
+
+**▶ [بازی آنلاین](https://polaris-void.github.io/Morchestan/)** · **⬇ [دانلود Morchestan.html (نسخهٔ ۵٫۰)](https://github.com/Polaris-Void/Morchestan/releases/download/v5.0/Morchestan.html)**
+
+<a href="https://polaris-void.github.io/Morchestan/"><img src="PREVIEW.FA.png" alt="مورچستان — یک کلونی در حال ترسیم ردهایش روی زمین" width="100%"></a>
 
 **بازی تک‌فایلی نبرد کلونی مورچه‌ها — دانلود کن، باز کن، بازی کن.**
 
@@ -34,11 +41,13 @@
 
 کار بین سه نژاد مورچه تقسیم می‌شود و ترکیبشان دست شماست:
 
-| نژاد | سرعت | ردّ | نقش |
-| :--- | :--- | :--- | :--- |
-| پیشاهنگ | تند | ضعیف | کاوشگرِ دوربرد |
-| کارگر | متعادل | متعادل | جویندهٔ هرروزهٔ غذا |
-| باربر | کند | قوی‌ترین | خطِ تدارکات |
+<table dir="rtl" width="100%">
+<thead><tr><th align="right">نژاد</th><th align="right">سرعت</th><th align="right">ردّ</th><th align="right">نقش</th></tr></thead><tbody>
+<tr><td align="right">پیشاهنگ</td><td align="right">تند</td><td align="right">ضعیف</td><td align="right">کاوشگرِ دوربرد</td></tr>
+<tr><td align="right">کارگر</td><td align="right">متعادل</td><td align="right">متعادل</td><td align="right">جویندهٔ هرروزهٔ غذا</td></tr>
+<tr><td align="right">باربر</td><td align="right">کند</td><td align="right">قوی‌ترین</td><td align="right">خطِ تدارکات</td></tr>
+</tbody></table>
+
 
 دیوارها و نواحی خطر قابل عبور نیستند — مورچه‌ها از کنارشان می‌پیچند و غذا هرگز داخلشان نمی‌نشیند.
 
@@ -50,39 +59,45 @@
 
 گونه‌ها به هر کلونی شخصیت می‌دهند:
 
-| گونه | برتری | ارتش |
-| :--- | :--- | :--- |
-| کارگر | بهترین جویندهٔ غذا، قوی‌ترین ردها | شروع ۱۵۰ · سقف ۹۰۰ |
-| جنگجو | سخت‌ترین ضربه، سخت‌جان‌ترین بدن‌ها | شروع ۱۱۵ · سقف ۷۲۰ |
-| هجومی | سریع‌ترین تولیدمثل، سیلِ مورچه روی نقشه | شروع ۲۰۵ · سقف ۱٬۲۵۰ |
+<table dir="rtl" width="100%">
+<thead><tr><th align="right">گونه</th><th align="right">برتری</th><th align="right">ارتش</th></tr></thead><tbody>
+<tr><td align="right">کارگر</td><td align="right">بهترین جویندهٔ غذا، قوی‌ترین ردها</td><td align="right">شروع ۱۵۰ · سقف ۹۰۰</td></tr>
+<tr><td align="right">جنگجو</td><td align="right">سخت‌ترین ضربه، سخت‌جان‌ترین بدن‌ها</td><td align="right">شروع ۱۱۵ · سقف ۷۲۰</td></tr>
+<tr><td align="right">هجومی</td><td align="right">سریع‌ترین تولیدمثل، سیلِ مورچه روی نقشه</td><td align="right">شروع ۲۰۵ · سقف ۱٬۲۵۰</td></tr>
+</tbody></table>
+
 
 ## مرکز فرمان
 
-| زبانه | چه چیزی آنجاست |
-| :--- | :--- |
-| بازی | حالت، تعداد کلونی‌ها، گونهٔ هر کلونی، جدول جنگ، آمار زنده |
-| ابزار | قلم‌های غذا / دیوار / خطر / پاک‌کن / جابه‌جایی لانه و اندازهٔ قلم |
-| ظاهر | ۸ زمین، ۱۲ پالت، روشنایی زمین (۶۰ تا ۱۵۰٪) |
-| پارامترها | تعداد مورچه (۲۰ تا ۲٬۵۰۰)، سرعت حرکت، ماندگاری فرومون، فاصلهٔ دید حسگر، ضریب کاوش، ترکیب نژادها |
-| رفتار | حالت کاوشگر / متعادل / بهره‌بردار، مقیاس زمانی ۰٫۵× تا ۶×، نوع نمایش مورچه، نمای «فقط ردهای فرومون»، نمایش ذرات |
-| صحنه‌ها | ۶ صحنهٔ آماده (دشت باز، هزارتو، ستون‌ها، راهرو، جزیره‌ها، مارپیچ) + ۶ جایگاه نقشهٔ شخصی |
-| صدا | بلندی صدا، صدای محیط، صدای رویدادها و نقاط عطف — همه سنتزشده، بدون هیچ فایل صوتی |
+<table dir="rtl" width="100%">
+<thead><tr><th align="right">زبانه</th><th align="right">چه چیزی آنجاست</th></tr></thead><tbody>
+<tr><td align="right">بازی</td><td align="right">حالت، تعداد کلونی‌ها، گونهٔ هر کلونی، جدول جنگ، آمار زنده</td></tr>
+<tr><td align="right">ابزار</td><td align="right">قلم‌های غذا / دیوار / خطر / پاک‌کن / جابه‌جایی لانه و اندازهٔ قلم</td></tr>
+<tr><td align="right">ظاهر</td><td align="right">۸ زمین، ۱۲ پالت، روشنایی زمین (۶۰ تا ۱۵۰٪)</td></tr>
+<tr><td align="right">پارامترها</td><td align="right">تعداد مورچه (۲۰ تا ۲٬۵۰۰)، سرعت حرکت، ماندگاری فرومون، فاصلهٔ دید حسگر، ضریب کاوش، ترکیب نژادها</td></tr>
+<tr><td align="right">رفتار</td><td align="right">حالت کاوشگر / متعادل / بهره‌بردار، مقیاس زمانی ۰٫۵× تا ۶×، نوع نمایش مورچه، نمای «فقط ردهای فرومون»، نمایش ذرات</td></tr>
+<tr><td align="right">صحنه‌ها</td><td align="right">۶ صحنهٔ آماده (دشت باز، هزارتو، ستون‌ها، راهرو، جزیره‌ها، مارپیچ) + ۶ جایگاه نقشهٔ شخصی</td></tr>
+<tr><td align="right">صدا</td><td align="right">بلندی صدا، صدای محیط، صدای رویدادها و نقاط عطف — همه سنتزشده، بدون هیچ فایل صوتی</td></tr>
+</tbody></table>
+
 
 تنظیمات خودشان ذخیره می‌شوند؛ نقشه‌ها فشرده ذخیره می‌شوند و در هر اندازه‌ای که بارگذاری‌شان کنید، خودشان را با آن صفحه وفق می‌دهند.
 
 ## کنترل‌ها
 
-| کیبورد | کار | لمس |
-| :--- | :--- | :--- |
-| `Space` | توقف / ادامه | دکمهٔ گرد در نوار بالا |
-| `S` | یک گام (تیک) به جلو | دکمهٔ گام در نوار بالا |
-| `R` | بازنشانی صحنه | دکمهٔ بازنشانی در نوار بالا |
-| `1` تا `5` | غذا / دیوار / پاک‌کن / خطر / لانه | کارت‌های ابزار در زبانهٔ ابزار |
-| `[` و `]` | کم و زیاد کردن اندازهٔ قلم | اسلایدر اندازهٔ قلم |
-| `F` | تمام‌صفحه | دکمهٔ تمام‌صفحه |
-| `M` | قطع / وصل صدا | دکمهٔ صدا |
-| `H` | راهنمای داخل بازی | دکمهٔ راهنما |
-| `Esc` | بستن پنجره‌های بازشو | لمس بیرون |
+<table dir="rtl" width="100%">
+<thead><tr><th align="right">کیبورد</th><th align="right">کار</th><th align="right">لمس</th></tr></thead><tbody>
+<tr><td align="right"><code>Space</code></td><td align="right">توقف / ادامه</td><td align="right">دکمهٔ گرد در نوار بالا</td></tr>
+<tr><td align="right"><code>S</code></td><td align="right">یک گام (تیک) به جلو</td><td align="right">دکمهٔ گام در نوار بالا</td></tr>
+<tr><td align="right"><code>R</code></td><td align="right">بازنشانی صحنه</td><td align="right">دکمهٔ بازنشانی در نوار بالا</td></tr>
+<tr><td align="right"><code>1</code> تا <code>5</code></td><td align="right">غذا / دیوار / پاک‌کن / خطر / لانه</td><td align="right">کارت‌های ابزار در زبانهٔ ابزار</td></tr>
+<tr><td align="right"><code>[</code> و <code>]</code></td><td align="right">کم و زیاد کردن اندازهٔ قلم</td><td align="right">اسلایدر اندازهٔ قلم</td></tr>
+<tr><td align="right"><code>F</code></td><td align="right">تمام‌صفحه</td><td align="right">دکمهٔ تمام‌صفحه</td></tr>
+<tr><td align="right"><code>M</code></td><td align="right">قطع / وصل صدا</td><td align="right">دکمهٔ صدا</td></tr>
+<tr><td align="right"><code>H</code></td><td align="right">راهنمای داخل بازی</td><td align="right">دکمهٔ راهنما</td></tr>
+<tr><td align="right"><code>Esc</code></td><td align="right">بستن پنجره‌های بازشو</td><td align="right">لمس بیرون</td></tr>
+</tbody></table>
+
 
 روی گوشی، پنل به کشوی پایینی با همان هفت زبانه تبدیل می‌شود؛ آن را از دستگیره‌اش بکشید. کشیدن روی بوم همیشه با قلمِ انتخاب‌شده رسم می‌کند.
 
@@ -124,3 +139,25 @@
 
 **چندنفره است؟**
 نه. جنگ‌ها میان کلونی‌هایی است که موتور ازدحامی هدایتشان می‌کند — جذابیتش در چیدن گونه‌ها و تماشای برنده است.
+
+## ساختار پروژه
+
+```
+Morchestan/
+├── index.html          ← کل بازی (≈۴۴۶KB، آفلاین)
+├── README.md           ← مستندات (انگلیسی)
+├── README.FA.md        ← همین فایل، فارسی
+├── home-colony.webp    ← تصویر اصلی
+├── colony-war.webp     ← تصویر جنگ کلونی‌ها
+├── maze-cyberpunk.webp ← تصویر صحنهٔ هزارتو
+├── LICENSE             ← مجوز آپاچی ۲٫۰
+└── SECURITY.md         ← سیاست امنیتی و سلب مسئولیت حقوقی
+```
+
+## حریم خصوصی
+
+بدون درخواست شبکه، بدون حساب، بدون آنالیتیکس. تنظیمات، زبان و تا شش نقشهٔ ذخیره‌شده فقط در `localStorage` دستگاه شما می‌مانند؛ «پاک‌کردن داده‌ها» در تب صحنه‌ها همه را پاک می‌کند.
+
+## مجوز
+
+تحت [مجوز آپاچی ۲٫۰](LICENSE) منتشر شده است؛ سیاست امنیتی و سلب مسئولیت در [SECURITY.md](SECURITY.md) آمده است.
