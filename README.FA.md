@@ -11,7 +11,7 @@
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
 [![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
 
-**▶ [بازی آنلاین](https://polaris-void.github.io/Morchestan/)** · **⬇ [دانلود Morchestan.html (نسخهٔ ۵٫۰)](https://github.com/Polaris-Void/Morchestan/releases/download/v5.0/Morchestan.html)**
+**▶ [بازی آنلاین](https://polaris-void.github.io/Morchestan/)** · **⬇ [دانلود Morchestan.html (نسخهٔ ۶)](https://github.com/Polaris-Void/Morchestan/releases/download/V6/Morchestan.html)**
 
 <a href="https://polaris-void.github.io/Morchestan/"><img src="PREVIEW.FA.png" alt="مورچستان — یک کلونی در حال ترسیم ردهایش روی زمین" width="100%"></a>
 

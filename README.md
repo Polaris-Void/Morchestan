@@ -11,7 +11,7 @@ English | [فارسی](README.FA.md)
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
 
-**▶ [Play online](https://polaris-void.github.io/Morchestan/)** · **⬇ [Download Morchestan.html (v5.0)](https://github.com/Polaris-Void/Morchestan/releases/download/v5.0/Morchestan.html)** · [How the colony thinks](#how-the-colony-thinks) · [Controls](#controls)
+**▶ [Play online](https://polaris-void.github.io/Morchestan/)** · **⬇ [Download Morchestan.html (V6)](https://github.com/Polaris-Void/Morchestan/releases/download/V6/Morchestan.html)** · [How the colony thinks](#how-the-colony-thinks) · [Controls](#controls)
 
 <a href="https://polaris-void.github.io/Morchestan/"><img src="PREVIEW.png" alt="Morchestan — one colony carving its trails through the world" width="100%"></a>
 
