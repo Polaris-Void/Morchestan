@@ -2,7 +2,7 @@
 
 English | [فارسی](README.FA.md)
 
-**v5.0 · 2–4 colony wars · up to 2,600 ants · ≈446 KiB**
+**V6 · 2–4 colony wars · up to 2,600 ants · ≈448 KiB**
 
 [![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
 [![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
@@ -129,8 +129,8 @@ Sound is on by default; browsers only ask for one first interaction before an au
 **Are my settings saved?**
 Yes, automatically — theme, terrain, language, parameters and mode persist locally, and up to six maps can be saved by name. *Wipe Data* in the Scenes tab clears everything.
 
-**Why did my walls disappear when I resized the window?**
-The grid re-flows to the new screen; ants and food survive, drawn obstacles and trails do not. Save the map first if it matters.
+**What happens to my walls when I resize the window?**
+Everything survives: walls, hazards and both pheromone fields are resampled onto the new grid, and ants, food and nests move proportionally. Fine detail may soften a little on a big size change, so saving the map first is still a good idea.
 
 **Is there a Persian interface?**
 Yes — tap the language button in the header. Persian is fully right-to-left, with localized digits, dates and clock.
@@ -142,7 +142,7 @@ No. The wars are between colonies run by the swarm engine — the fun is tuning 
 
 ```
 Morchestan/
-├── index.html          ← the whole game (≈446 KiB, runs offline)
+├── index.html          ← the whole game (≈448 KiB, runs offline)
 ├── README.md           ← this file (English)
 ├── README.FA.md        ← its Persian twin
 ├── PREVIEW.png         ← hero preview (English)

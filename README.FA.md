@@ -2,7 +2,7 @@
 
 [English](README.md) | فارسی
 
-**نسخهٔ ۵٫۰ · جنگ ۲ تا ۴ کلونی · تا ۲٬۶۰۰ مورچه · ≈۴۴۶ کیلوبایت**
+**نسخهٔ ۶ · جنگ ۲ تا ۴ کلونی · تا ۲٬۶۰۰ مورچه · ≈۴۴۸ کیلوبایت**
 
 [![آفلاین صددرصد](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
 [![یک فایل HTML](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
@@ -11,9 +11,9 @@
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
 [![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
 
-**▶ [بازی آنلاین](https://polaris-void.github.io/Morchestan/)** · **⬇ [دانلود Morchestan.html (نسخهٔ ۶)](https://github.com/Polaris-Void/Morchestan/releases/download/V6/Morchestan.html)**
+**▶ [بازی آنلاین](https://polaris-void.github.io/Morchestan/#lang=fa)** · **⬇ [دانلود Morchestan.html (نسخهٔ ۶)](https://github.com/Polaris-Void/Morchestan/releases/download/V6/Morchestan.html)**
 
-<a href="https://polaris-void.github.io/Morchestan/"><img src="PREVIEW.FA.png" alt="مورچستان — یک کلونی در حال ترسیم ردهایش روی زمین" width="100%"></a>
+<a href="https://polaris-void.github.io/Morchestan/#lang=fa"><img src="PREVIEW.FA.png" alt="مورچستان — یک کلونی در حال ترسیم ردهایش روی زمین" width="100%"></a>
 
 **بازی تک‌فایلی نبرد کلونی مورچه‌ها — دانلود کن، باز کن، بازی کن.**
 
@@ -110,7 +110,7 @@
 
 ## بازی
 
-- **آنلاین:** [polaris-void.github.io/Morchestan](https://polaris-void.github.io/Morchestan/)
+- **آنلاین:** [polaris-void.github.io/Morchestan](https://polaris-void.github.io/Morchestan/#lang=fa)
 - **آفلاین:** فایل `index.html` را از همین ریپازیتوری (یا فایل انتشار `Morchestan.html`) دانلود کنید و باز کنید — تمامِ نصب همین است.
 
 <a name="requirements-fa"></a>
@@ -131,8 +131,8 @@
 **تنظیماتم ذخیره می‌شود؟**
 بله، خودکار — تم، زمین، زبان، پارامترها و حالت بازی به‌صورت محلی می‌مانند و تا شش نقشه با نام ذخیره می‌شوند. «پاک‌کردن داده‌ها» در زبانهٔ صحنه‌ها همه‌چیز را پاک می‌کند.
 
-**چرا با تغییر اندازهٔ پنجره دیوارهایم پاک شدند؟**
-شبکه با صفحهٔ جدید بازچینی می‌شود؛ مورچه‌ها و غذاها می‌مانند اما دیوارهای رسم‌شده و ردها نه. اگر مهم‌اند، اول نقشه را ذخیره کنید.
+**با تغییر اندازهٔ پنجره چه بلایی سر دیوارهایم می‌آید؟**
+همه‌چیز می‌ماند: دیوارها، نواحی خطر و هر دو میدان فرومون روی شبکهٔ جدید نمونه‌برداری مجدد می‌شوند و مورچه‌ها، غذاها و لانه‌ها به‌تناسب جابه‌جا می‌شوند. در تغییر اندازهٔ بزرگ ممکن است جزئیات ریز کمی نرم شوند، پس ذخیره‌کردن نقشه از قبل همچنان کار خوبی است.
 
 **رابط فارسی دارد؟**
 بله — دکمهٔ زبان را در نوار بالا بزنید. فارسی کاملاً راست‌به‌چپ است، با ارقام، تاریخ و ساعت بومی.
@@ -144,7 +144,7 @@
 
 ```
 Morchestan/
-├── index.html          ← کل بازی (≈۴۴۶KB، آفلاین)
+├── index.html          ← کل بازی (≈۴۴۸KB، آفلاین)
 ├── README.md           ← مستندات (انگلیسی)
 ├── README.FA.md        ← همین فایل، فارسی
 ├── PREVIEW.png         ← پیش‌نمایش اصلی (انگلیسی)

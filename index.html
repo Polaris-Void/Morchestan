@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#17171f">
 <meta name="color-scheme" content="dark">
 <meta name="mobile-web-app-capable" content="yes">
@@ -2086,6 +2086,9 @@ let currentLang = 'en';
 try {
   const saved = localStorage.getItem('acsLang');
   currentLang = saved === 'fa' ? 'fa' : 'en';
+  /* #lang=fa / #lang=en deep link (e.g. from the Persian README) wins */
+  const hashLang = new URLSearchParams(location.hash.replace(/^#/, '')).get('lang');
+  if (hashLang === 'fa' || hashLang === 'en') currentLang = hashLang;
 } catch (e) {}
 
 function t(key) { return (i18n[currentLang] && i18n[currentLang][key]) || i18n.en[key] || key; }
@@ -4652,6 +4655,7 @@ let frameCount = 0, fpsTime = performance.now(), currentFps = 60, statsTime = 0;
 let tpsCount = 0, tpsTime = performance.now(), currentTps = 60;
 
 function simTick() {
+  tpsCount++;   /* TPS counts simulation steps, not rendered frames */
   updateAnts();
   // Pheromone fields evolve every 2–3 ticks with compensated rates
   // (evap^N, diffusion·N) — identical trail morphology over time, a fraction
@@ -4676,7 +4680,7 @@ function stepOnce() {
 
 function loop(now) {
   requestAnimationFrame(loop);
-  frameCount++; tpsCount++;
+  frameCount++;
   if (now - fpsTime >= 500) {
     currentFps = Math.min(240, Math.round((frameCount * 1000) / (now - fpsTime)));
     frameCount = 0; fpsTime = now;
@@ -4892,11 +4896,13 @@ const BRUSH_KEYS = { Digit1: 'food', Digit2: 'wall', Digit3: 'erase', Digit4: 'h
 
 window.addEventListener('keydown', (e) => {
   const tag = e.target && e.target.tagName;
-  if (tag === 'INPUT' || tag === 'TEXTAREA' || e.target.isContentEditable) return;
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target.isContentEditable) return;
   if (e.metaKey || e.ctrlKey || e.altKey) return;
 
   if (e.code === 'Space') {
-    if (e.target === document.body) e.preventDefault();
+    /* always preventDefault: with a button focused, Space would otherwise
+       toggle pause here AND activate that button on keyup */
+    e.preventDefault();
     togglePause();
     return;
   }
@@ -6090,10 +6096,22 @@ function loadSettingsIntoState() {
     const d = JSON.parse(raw);
     if (d.config) {
       for (const k of PERSIST_KEYS) if (k in d.config) CONFIG[k] = d.config[k];
-      if (CONFIG.antCount > 2500) CONFIG.antCount = 2500;
-      if (CONFIG.antCount < 20) CONFIG.antCount = 20;
+      /* stored settings are untrusted: every numeric field is clamped to its
+         slider range with a sane default, so NaN / out-of-range values from
+         a corrupt or hand-edited entry cannot break the simulation */
+      const num = (v, lo, hi, def) => (typeof v === 'number' && isFinite(v)) ? Math.min(hi, Math.max(lo, v)) : def;
+      CONFIG.antCount = Math.round(num(CONFIG.antCount, 20, 2500, 1200));
+      CONFIG.antSpeed = num(CONFIG.antSpeed, 0.5, 10, 4);
+      CONFIG.evaporation = num(CONFIG.evaporation, 0.85, 0.9995, 0.99);
+      CONFIG.sensorDist = num(CONFIG.sensorDist, 5, 60, 25);
+      CONFIG.wanderStrength = num(CONFIG.wanderStrength, 0.01, 2, 0.22);
+      CONFIG.mixScout = num(CONFIG.mixScout, 0, 100, 30);
+      CONFIG.mixWorker = num(CONFIG.mixWorker, 0, 100, 50);
+      CONFIG.mixCarrier = num(CONFIG.mixCarrier, 0, 100, 20);
+      for (const k of ['soundOn', 'ambientOn', 'eventsOn', 'milestoneOn', 'trailsOnly', 'particlesOn'])
+        CONFIG[k] = !!CONFIG[k];
       CONFIG.brushSize = clampBrush(CONFIG.brushSize);
-      if (!(CONFIG.brushMode in TOOL_LABEL_KEYS)) CONFIG.brushMode = 'food';
+      if (!Object.prototype.hasOwnProperty.call(TOOL_LABEL_KEYS, CONFIG.brushMode)) CONFIG.brushMode = 'food';
       if (!['realistic', 'simple', 'dots', 'streaks'].includes(CONFIG.antAppearance)) CONFIG.antAppearance = 'realistic';
       if (!['explorer', 'balanced', 'exploiter'].includes(CONFIG.behavior)) CONFIG.behavior = 'balanced';
       /* time scale: reference range 0.5–6×, snapped to 0.25 steps */
@@ -6102,7 +6120,7 @@ function loadSettingsIntoState() {
     }
     if (d.theme && THEMES[d.theme]) currentTheme = d.theme;
     if (d.terrain && TERRAINS[d.terrain]) currentTerrain = d.terrain;
-    if (typeof d.terrainBrightness === 'number') terrainBrightness = Math.max(60, Math.min(150, d.terrainBrightness));
+    if (typeof d.terrainBrightness === 'number' && isFinite(d.terrainBrightness)) terrainBrightness = Math.max(60, Math.min(150, d.terrainBrightness));
     if (d.preset && ['open', 'maze', 'pillars', 'corridor', 'islands', 'spiral'].includes(d.preset)) currentPreset = d.preset;
     if (d.mode === 'war') CONFIG.mode = 'war';
     else if (d.mode === 'single') CONFIG.mode = 'single';
@@ -6164,9 +6182,11 @@ function rleEncode(arr) {
 
 function rleDecode(pairs, n) {
   const out = new Uint8Array(n);
+  if (!Array.isArray(pairs)) return out;
   let i = 0;
   for (let k = 0; k + 1 < pairs.length; k += 2) {
     const c = pairs[k], v = pairs[k + 1];
+    if (!Number.isFinite(c) || !Number.isFinite(v) || c < 0) continue;
     if (v !== 0 && i < n) out.fill(v, i, Math.min(n, i + c));
     i += c;
   }
@@ -6219,6 +6239,8 @@ function saveCurrentMap(name) {
 
 function applyMapWallsAndFood(m) {
   try {
+    if (!Number.isInteger(m.w) || !Number.isInteger(m.h) || m.w < 1 || m.h < 1 || m.w > 4096 || m.h > 4096)
+      return false;
     if (m.w === gridW && m.h === gridH) {
       walls.set(rleDecode(m.walls, gridW * gridH));
       hazards.set(rleDecode(m.hazards, gridW * gridH));
@@ -6228,15 +6250,19 @@ function applyMapWallsAndFood(m) {
       walls.set(resampleGrid(srcWalls, m.w, m.h, gridW, gridH));
       hazards.set(resampleGrid(srcHaz, m.w, m.h, gridW, gridH));
     }
-    foodSources = (m.food || []).map(f => ({
+    foodSources = (Array.isArray(m.food) ? m.food : [])
+      .filter(f => f && Number.isFinite(f.fx) && Number.isFinite(f.fy))
+      .map(f => {
+      const amount = Number.isFinite(f.amount) && f.amount > 0 ? f.amount : 100;
+      return {
       x: Math.max(40, Math.min(worldWpx - 40, f.fx * worldWpx)),
       y: Math.max(40, Math.min(worldHpx - 40, f.fy * worldHpx)),
-      amount: f.amount,
-      radius: Math.max(6, Math.sqrt(f.amount) * 1.45),
-      colorIndex: f.ci % 8,
-      seed: f.seed || Math.random() * Math.PI * 2,
+      amount,
+      radius: Math.max(6, Math.sqrt(amount) * 1.45),
+      colorIndex: ((f.ci | 0) % 8 + 8) % 8,
+      seed: Number.isFinite(f.seed) ? f.seed : Math.random() * Math.PI * 2,
       corpse: !!f.cp
-    }));
+      };});
     for (const col of colonies) {
       col.gridHome.fill(0); col.gridFood.fill(0);
       col.nextHome.fill(0); col.nextFood.fill(0);
