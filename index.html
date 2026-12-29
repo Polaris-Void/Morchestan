@@ -2086,7 +2086,10 @@ let currentLang = 'en';
 try {
   const saved = localStorage.getItem('acsLang');
   currentLang = saved === 'fa' ? 'fa' : 'en';
-  /* #lang=fa / #lang=en deep link (e.g. from the Persian README) wins */
+} catch (e) {}
+try {
+  /* #lang=fa / #lang=en deep link (e.g. from the Persian README) wins,
+     even when localStorage is unavailable and throws above */
   const hashLang = new URLSearchParams(location.hash.replace(/^#/, '')).get('lang');
   if (hashLang === 'fa' || hashLang === 'en') currentLang = hashLang;
 } catch (e) {}
