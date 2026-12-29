@@ -1967,7 +1967,7 @@ const i18n = {
     antCount: "Ant Count", antSpeed: "Movement Speed", evaporation: "Pheromone Persistence", sensorDist: "Sensor Distance", wander: "Exploration Factor",
     mix: "Ant Type Mix", scout: "Scout", worker: "Worker", carrier: "Carrier",
     behaviorMode: "Colony Behavior Mode", explorer: "Explorer", balanced: "Balanced", exploiter: "Exploiter",
-    timeScale: "Time Scale", speedPopTitle: "Game speed",
+    speedPopTitle: "Game speed",
     speedHint: "Simulation speed is the ⏩ button in the top bar — tap it and pick a preset.", appearance: "Ant Appearance", appearReal: "Realistic", appearSimple: "Simple", appearDots: "Dots", appearStreaks: "Streaks",
     trailsOnly: "Trails Only", trailsOnlySub: "Ants are hidden", particles: "Show Particles", particlesSub: "Pickup & battle bursts",
     presetDesc: "Ready-made scenarios — rebuilds the map",
@@ -1987,9 +1987,9 @@ const i18n = {
     controls: "Controls ⌃",
     singleDesc: "The classic sandbox: one colony, full manual control of population.",
     warDesc: "2–4 colonies fight over the food. Colonies breed new ants from stored food — the last nest standing wins.",
-    warColonies: "Colonies", warSpeciesLbl: "Species", startBattle: "⚔ Start Battle", restartBattle: "🔄 Restart Battle",
+    warColonies: "Colonies", warSpeciesLbl: "Species", restartBattle: "🔄 Restart Battle",
     warSliderHint: "Population is controlled by breeding during a war",
-    lbTitle: "War Leaderboard", lbColony: "Colony", lbSpecies: "Species", lbPop: "Ants", lbFood: "Food", lbKills: "Kills", lbLosses: "Losses", lbStatus: "Status",
+    lbTitle: "War Leaderboard", lbColony: "Colony", lbPop: "Ants", lbFood: "Food", lbKills: "Kills", lbLosses: "Losses", lbStatus: "Status",
     lbAlive: "Alive", lbDead: "Wiped out", lbWinner: "★ Victor",
     toastWarStart: "The battle has begun!", toastVictory: "🏆 The {name} colony wins the war!", toastEliminated: "☠ The {name} colony has been wiped out",
     toastModeSingle: "Single-colony mode", toastSaved: "Settings saved ✓", toastReset: "Ecosystem reset", toastClearedTrails: "Pheromones cleared", toastClearedWalls: "Obstacles cleared",
@@ -2031,7 +2031,7 @@ const i18n = {
     antCount: "تعداد مورچه‌ها", antSpeed: "سرعت حرکت", evaporation: "ماندگاری فرومون", sensorDist: "فاصلهٔ دید حسگر", wander: "ضریب کاوش",
     mix: "ترکیب نژاد مورچه‌ها", scout: "پیشاهنگ", worker: "کارگر", carrier: "باربر",
     behaviorMode: "حالت رفتاری کلونی", explorer: "کاوشگر", balanced: "متعادل", exploiter: "بهره‌بردار",
-    timeScale: "مقیاس زمانی", speedPopTitle: "سرعت بازی",
+    speedPopTitle: "سرعت بازی",
     speedHint: "سرعت شبیه‌سازی، دکمهٔ ⏩ در نوار بالاست — بزنید و یکی از پله‌ها را انتخاب کنید.", appearance: "نوع نمایش مورچه", appearReal: "واقعی", appearSimple: "ساده", appearDots: "نقطه", appearStreaks: "دنباله",
     trailsOnly: "فقط ردهای فرومون", trailsOnlySub: "مورچه‌ها پنهان می‌شوند", particles: "نمایش ذرات", particlesSub: "انفجار جمع‌آوری و نبرد",
     presetDesc: "صحنهٔ آماده — نقشه را از نو می‌سازد",
@@ -2051,9 +2051,9 @@ const i18n = {
     controls: "کنترل‌ها ⌃",
     singleDesc: "سندباکس کلاسیک: یک کلونی و کنترل کامل دستی روی جمعیت.",
     warDesc: "۲ تا ۴ کلونی بر سر غذا می‌جنگند. کلونی‌ها با انبارشان مورچه تازه تولید می‌کنند — آخرین لانهٔ باقی‌مانده پیروز است.",
-    warColonies: "کلونی‌ها", warSpeciesLbl: "گونه", startBattle: "⚔ شروع نبرد", restartBattle: "🔄 شروع دوباره",
+    warColonies: "کلونی‌ها", warSpeciesLbl: "گونه", restartBattle: "🔄 شروع دوباره",
     warSliderHint: "در جنگ، جمعیت با تولیدمثل کنترل می‌شود",
-    lbTitle: "جدول جنگ", lbColony: "کلونی", lbSpecies: "گونه", lbPop: "مورچه", lbFood: "انبار", lbKills: "شکار", lbLosses: "تلفات", lbStatus: "وضعیت",
+    lbTitle: "جدول جنگ", lbColony: "کلونی", lbPop: "مورچه", lbFood: "انبار", lbKills: "شکار", lbLosses: "تلفات", lbStatus: "وضعیت",
     lbAlive: "زنده", lbDead: "نابودشده", lbWinner: "★ پیروز",
     toastWarStart: "نبرد آغاز شد!", toastVictory: "🏆 کلونی {name} جنگ را برد!", toastEliminated: "☠ کلونی {name} نابود شد",
     toastModeSingle: "حالت تک‌کلونی", toastSaved: "تنظیمات ذخیره شد ✓", toastReset: "اکوسیستم ریست شد", toastClearedTrails: "فرومون‌ها پاک شدند", toastClearedWalls: "دیوارها پاک شدند",
@@ -2194,7 +2194,6 @@ const CONFIG = {
 let colonies = [];                // colonies[0] is the primary/user colony
 let warOver = false;
 let nextMilestone = 100;          // totalCollected() level that triggers the next milestone chime
-let totalCollectedStart = 0;      // snapshot for single-colony score display
 let currentPreset = 'open';
 let carryingCount = 0;
 let simTicks = 0;
@@ -4439,9 +4438,6 @@ function renderAnts() {
   }
 }
 
-function accentOf(col) {
-  return col.accentStr || (col.accentStr = col.spec ? rgbToHex(shadeRGB(col.rgb, 1.5)) : THEMES[currentTheme].accent);
-}
 function antSpritesReady() {
   for (const col of colonies) if (!col.spriteBank) return false;
   return true;
@@ -6075,7 +6071,7 @@ function saveSettingsSoon() {
 
 function saveSettingsNow() {
   const data = {
-    lang: currentLang, theme: currentTheme, terrain: currentTerrain,
+    theme: currentTheme, terrain: currentTerrain,
     terrainBrightness, preset: currentPreset,
     mode: CONFIG.mode, warCount: CONFIG.warCount, warSpecies: CONFIG.warSpecies.slice(0, 4),
     config: {}

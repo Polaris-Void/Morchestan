@@ -2,7 +2,7 @@
 
 English | [فارسی](README.FA.md)
 
-**v5.0 · 2–4 colony wars · up to 2,500 ants · ≈446 KiB**
+**v5.0 · 2–4 colony wars · up to 2,600 ants · ≈446 KiB**
 
 [![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
 [![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
@@ -55,7 +55,7 @@ Walls and hazards are impassable — ants steer around them, and food never spaw
 
 **Single Colony** is the classic sandbox: one nest, up to 2,500 ants, and full manual control of population, speed, sensing and exploration.
 
-**Colony War** takes the same world and hands it to 2–4 rival colonies. Each one breeds new ants from its stored food; enemies that meet fight to the death, and fallen ants become small food piles — so a battlefield feeds the survivors. The last nest standing wins, and the leaderboard tracks ants, food, kills and losses per colony.
+**Colony War** takes the same world and hands it to 2–4 rival colonies. Each one breeds new ants from its stored food; enemies that meet fight to the death, and fallen ants become small food piles — so a battlefield feeds the survivors. The last nest standing wins, and the leaderboard tracks ants, food, kills and losses per colony. Breeding can push the combined population to the game's 2,600-ant hard cap (the single-colony slider tops out at 2,500).
 
 Species shape each colony:
 
@@ -145,7 +145,8 @@ Morchestan/
 ├── index.html          ← the whole game (≈446 KiB, runs offline)
 ├── README.md           ← this file (English)
 ├── README.FA.md        ← its Persian twin
-├── home-colony.webp    ← hero screenshot
+├── PREVIEW.png         ← hero preview (English)
+├── PREVIEW.FA.png      ← hero preview (Persian)
 ├── colony-war.webp     ← Colony War screenshot
 ├── maze-cyberpunk.webp ← Maze scenario screenshot
 ├── LICENSE             ← Apache License 2.0
