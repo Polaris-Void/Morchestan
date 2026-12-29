@@ -27,11 +27,11 @@ Thousands of ants forage, lay pheromone trails and find the shortest paths on th
 
 **Colony War** — three rival colonies fighting over the food, with the live leaderboard tracking ants, food, kills and losses:
 
-![Three colonies fighting over the food](colony-war.webp)
+![Three colonies fighting over the food](colony-war.png)
 
 **Maze · Cyberpunk** — the maze scenario under the Cyberpunk palette; the world fills the screen edge to edge, with the panel folded away:
 
-![The maze scenario in full-bleed view](maze-cyberpunk.webp)
+![The maze scenario in full-bleed view](maze-cyberpunk.png)
 
 ---
 
@@ -147,8 +147,8 @@ Morchestan/
 ├── README.FA.md        ← its Persian twin
 ├── PREVIEW.png         ← hero preview (English)
 ├── PREVIEW.FA.png      ← hero preview (Persian)
-├── colony-war.webp     ← Colony War screenshot
-├── maze-cyberpunk.webp ← Maze scenario screenshot
+├── colony-war.png     ← Colony War screenshot
+├── maze-cyberpunk.png ← Maze scenario screenshot
 ├── LICENSE             ← Apache License 2.0
 └── SECURITY.md         ← security policy & legal disclaimer
 ```
