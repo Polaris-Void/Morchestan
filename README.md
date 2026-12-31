@@ -4,12 +4,12 @@ English | [فارسی](README.FA.md)
 
 **V6 · 2–4 colony wars · up to 2,600 ants · ≈448 KiB**
 
-[![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
-[![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
-[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#)
-[![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#)
-[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
-[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
+[![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy)
+[![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#play)
+[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy)
+[![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#built-to-run-anywhere)
+[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#built-to-run-anywhere)
+[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
 **▶ [Play online](https://polaris-void.github.io/Morchestan/)** · **⬇ [Download Morchestan.html (V6)](https://github.com/Polaris-Void/Morchestan/releases/download/V6/Morchestan.html)** · [How the colony thinks](#how-the-colony-thinks) · [Controls](#controls)
 

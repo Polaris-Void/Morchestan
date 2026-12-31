@@ -6215,7 +6215,7 @@ function loadMaps() {
     const raw = localStorage.getItem(MAPS_KEY);
     if (!raw) return [];
     const maps = JSON.parse(raw);
-    return Array.isArray(maps) ? maps : [];
+    return Array.isArray(maps) ? maps.filter(m => m && typeof m === 'object' && typeof m.name === 'string' && m.name) : [];
   } catch (e) { return []; }
 }
 

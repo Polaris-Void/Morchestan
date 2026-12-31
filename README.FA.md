@@ -4,12 +4,12 @@
 
 **نسخهٔ ۶ · جنگ ۲ تا ۴ کلونی · تا ۲٬۶۰۰ مورچه · ≈۴۴۸ کیلوبایت**
 
-[![آفلاین صددرصد](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
-[![یک فایل HTML](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
-[![بدون داده‌برداری](https://img.shields.io/badge/telemetry-none-0b7d72)](#)
-[![بدون وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#)
-[![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
-[![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
+[![آفلاین صددرصد](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy-fa)
+[![یک فایل HTML](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#play-fa)
+[![بدون داده‌برداری](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy-fa)
+[![بدون وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#built-fa)
+[![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#built-fa)
+[![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
 
 **▶ [بازی آنلاین](https://polaris-void.github.io/Morchestan/#lang=fa)** · **⬇ [دانلود Morchestan.html (نسخهٔ ۶)](https://github.com/Polaris-Void/Morchestan/releases/download/V6/Morchestan.html)**
 
@@ -101,6 +101,7 @@
 
 روی گوشی، پنل به کشوی پایینی با همان هفت زبانه تبدیل می‌شود؛ آن را از دستگیره‌اش بکشید. کشیدن روی بوم همیشه با قلمِ انتخاب‌شده رسم می‌کند.
 
+<a name="built-fa"></a>
 ## برای اجرا در هر جا ساخته شده
 
 - **یک فایل، بدون هیچ وابستگی.** نه مرحلهٔ build، نه کتابخانه‌ای، نه درخواست شبکه‌ای — فونت‌ها داخل فایل جاسازی شده‌اند، گرافیک با کد کشیده می‌شود و صداها با Web Audio API سنتز می‌شوند.
@@ -108,6 +109,7 @@
 - **به‌جای لگ‌زدن، خودش را سازگار می‌کند.** گامِ ثابتِ ۶۰ هرتزِ شبیه‌سازی از رندر جدا شده است؛ وقتی دستگاه کم می‌آورد، اول بودجهٔ شبیه‌سازی کم می‌شود، بعد رزولوشن رندر پله‌پله از ۲٫۰× به ۱٫۲۵× پایین می‌آید و با رفع بار دوباره بالا می‌رود. رفتن به یک تب دیگر یا مینیمم‌کردن پنجره هم موتور صدا را معلق می‌کند.
 - **دوزبانه تا مغز استخوان.** پیش‌فرض انگلیسی است و فارسی (راست‌به‌چپ، با ارقام و تاریخ فارسی) یک لمس فاصله دارد — کل رابط، نه فقط منوها.
 
+<a name="play-fa"></a>
 ## بازی
 
 - **آنلاین:** [polaris-void.github.io/Morchestan](https://polaris-void.github.io/Morchestan/#lang=fa)
@@ -155,10 +157,12 @@ Morchestan/
 └── SECURITY.md         ← سیاست امنیتی و سلب مسئولیت حقوقی
 ```
 
+<a name="privacy-fa"></a>
 ## حریم خصوصی
 
 بدون درخواست شبکه، بدون حساب، بدون آنالیتیکس. تنظیمات، زبان و تا شش نقشهٔ ذخیره‌شده فقط در `localStorage` دستگاه شما می‌مانند؛ «پاک‌کردن داده‌ها» در تب صحنه‌ها همه را پاک می‌کند.
 
+<a name="license-fa"></a>
 ## مجوز
 
 تحت [مجوز آپاچی ۲٫۰](LICENSE) منتشر شده است؛ سیاست امنیتی و سلب مسئولیت در [SECURITY.md](SECURITY.md) آمده است.
